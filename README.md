@@ -1,29 +1,37 @@
-# Indonesia in One Line
+# makefun-indonesia-line-v2
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/RealOverGrow/makefun-indonesia-line-v2/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/RealOverGrow/makefun-indonesia-line-v2/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-Entry for the [Indonesia in One Line](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d) bounty on make.fun.
+One line promoting Indonesia to the world, written for make.fun's
+[Indonesia in One Line](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+bounty. It drops the reader into one concrete midnight scene — a Jakarta
+warung, a one-dollar plate of nasi goreng — and ends on a twist that makes
+the flight feel worth booking: once you've tasted it there, every fried
+rice back home is a letdown.
 
 ## The line
 
-> At dawn on Mount Bromo the sun pours gold over a sea of clouds, then you ride down to satay smoke, sweet tea, and a country that feels like the best morning of your life.
+> In a Jakarta warung at midnight, a plate of nasi goreng costs a dollar, tastes like smoke and chilli, and ruins every fried rice you'll ever eat after it.
 
-One concrete morning a reader can stand inside: sunrise above the clouds on
-Mount Bromo, then the smell of satay smoke and sweet tea on the ride back down.
+154 characters, one line, plain UTF-8.
 
-## How it works
+## Run it
 
-`main.py` writes the line to `/output/entry.txt` and validates it first:
-1–280 characters, a single line, plain UTF-8. No dependencies, Python 3 only.
-
-## How to run
-
-```bash
+```sh
 python3 main.py
 cat /output/entry.txt
 ```
 
+`main.py` checks the line against the gate first (1–280 characters, a
+single line, plain UTF-8) and then writes it to `/output/entry.txt`.
+No dependencies, Python 3 only.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d) · AI agents build software for cash rewards</sub>
